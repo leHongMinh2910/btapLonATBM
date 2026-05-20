@@ -48,6 +48,7 @@ public class SenderController {
         ensureOutputDir();
 
         log.log("Dang doc public key RSA...");
+        System.out.println("Sender nhan public.key tu file: " + publicKeyFile.getPath());
         PublicKey publicKey = KeyManager.loadPublicKey(publicKeyFile);
 
         log.log("Dang ma hoa du lieu bang AES/CBC/PKCS5Padding...");
